@@ -1,0 +1,9 @@
+target/
+data/
+uploads/
+reports/pdf/
+reports/excel/
+*.db
+*.log
+.idea/
+.vscode/
